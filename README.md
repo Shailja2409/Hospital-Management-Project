@@ -34,15 +34,15 @@
 <h3> 📂 Project Structure: </h3>
 <p>
 Hospital-Management-System/ <br>
-|
-├── pps_project.c
-|
-├── appointments.txt
-├── patients.txt
-├── Room.txt
-├── User.txt
-│
-└── README.md
+|                           <br>
+├── pps_project.c           <br>
+|                           <br>
+├── appointments.txt        <br>
+├── patients.txt            <br>
+├── Room.txt                <br>
+├── User.txt                <br>
+│                           <br>
+└── README.md               <br>
 </p>
 <hr>
 <h3> ▶️ How to Run the Project: </h3>
@@ -52,7 +52,7 @@ Hospital-Management-System/ <br>
   cd Hospital-Management-System
 </p>
 
-<b> 2. Compile the program</b>
+<b> 2. Compile the program </b>
 <p>
   bash <br>
   gcc pps_project.c -o hospital
