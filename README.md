@@ -19,9 +19,11 @@
 </ul>
 
 <h3> ▶️ How to Run: </h3>
-<p> Compile the C program: <br>
+<ul> 
+  <li> Compile the C program: 
 bash-
-gcc main.c -o hospital </p>
+gcc main.c -o hospital </li>
+</ul>
 
 <p> Run the application: <br>
 bash-
