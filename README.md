@@ -34,16 +34,17 @@
 <h3> 📂 Project Structure: </h3>
 <p>
 Hospital-Management-System/ <br>
-Hospital-Management-System/
-│
+<pre>
+  │
 ├── main.c
 │
 ├── patients.txt
 ├── appointments.txt
 ├── room.txt
 ├── Users.txt
-│   
+│
 └── README.md
+</pre>
 
 </p>
 <hr>
