@@ -35,13 +35,11 @@
 <p>
 Hospital-Management-System/ <br>
 <pre>
-  │
-├── main.c
-│
-├── patients.txt
 ├── appointments.txt
 ├── room.txt
-├── Users.txt
+├── User.txt
+├── patients.txt
+├── pps_project.c
 │
 └── README.md
 </pre>
