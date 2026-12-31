@@ -34,15 +34,17 @@
 <h3> 📂 Project Structure: </h3>
 <p>
 Hospital-Management-System/ <br>
-|                           <br>
-├── pps_project.c         <br>
-|                           <br>
-├── appointments.txt        <br>
-├── patients.txt            <br>
-├── Room.txt                <br>
-├── User.txt                <br>
-│                           <br>
-└── README.md               <br>
+Hospital-Management-System/
+│
+├── main.c
+│
+├── patients.txt
+├── appointments.txt
+├── room.txt
+├── Users.txt
+│   
+└── README.md
+
 </p>
 <hr>
 <h3> ▶️ How to Run the Project: </h3>
